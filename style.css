@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    /* The new background image */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('background.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    padding: 2rem;
+    border-radius: 10px;
+    background: rgba(30, 30, 30, 0.85); /* Slightly transparent background */
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    border: 1px solid rgba(255, 0, 0, 0.4);
+    backdrop-filter: blur(5px); /* Adds a cool blur effect to the background */
+}
+
+header h1 {
+    color: #ff0000;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #aaaaaa;
+}
+
+main h2 {
+    margin-top: 2rem;
+    font-size: 1.8rem;
+}
+
+.copy-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.copy-button {
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.copy-button:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+}
+
+.copy-success-message {
+    visibility: hidden;
+    background-color: #28a745;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 15px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.copy-success-message.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+footer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #666666;
+}
